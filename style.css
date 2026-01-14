@@ -1,0 +1,86 @@
+body {
+	font-family: Arial, sans-serif;
+	margin: 0;
+	padding: 0;
+}
+
+nav {
+	background-color: #333;
+	color: deepskyblue;
+	padding: 1em;
+	text-align: center;
+}
+
+nav ul {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+nav li {
+	display: inline-block;
+	margin-right: 20px;
+}
+
+nav a {
+	color: #fff;
+	text-decoration: none;
+}
+
+section {
+	padding: 2em;
+}
+
+#home {
+	background-color: lightblue;
+	align-items: left;
+	text-align: center;
+	
+;
+}
+
+#about {
+	background-color:lightcoral;
+	align-items: center;
+	flex-direction: column;
+	display: flex;
+}
+
+#skills {
+	background-color: violet;
+	flex-direction: column;
+	display: flex;
+	align-items: center;
+}
+
+#contact {
+	background-color: palegoldenrod;
+}
+
+img {
+	width: 150px;
+	height: 150px;
+	border-radius: 100%;
+	margin: 20px;
+	align-items: left;
+}
+
+#contact-form {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+#contact-form input, #contact-form textarea {
+	width: 50%;
+	padding: 10px;
+	margin-bottom: 20px;
+	border: 1px solid #ccc;
+}
+
+footer {
+	background-color: #333;
+	color: #fff;
+	padding: 1em;
+	text-align: center;
+	clear: both;
